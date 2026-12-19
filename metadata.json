@@ -1,0 +1,6 @@
+{
+  "name": "JobNest",
+  "description": "JobNest – Your Next Opportunity Starts Here. Connect with verified companies for full-time roles, internships, remote positions, and freelance projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
